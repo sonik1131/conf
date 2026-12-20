@@ -6,42 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Конференции ВАК/РИНЦ
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-UID:474144266@konferencii
-DTSTAMP:20261219T050049Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:📖 ! ДЕДЛАЙН подачи: VI Международная
-  научно-практическая конференция «Комп
- ьютерные приложения для управления и у
- стойчивого развития\, материа [РИНЦ\, пл
- атно]
-DESCRIPTION:Проведение: 22.12.2026–24.12.2026\nДедлайн
-  подачи: 18.12.2026\nИндексация: РИНЦ\nПублик
- ация: платно\nМесто: Таджикистан\, г. Душ
- анбе\, Таджикский технический универси
- тет имени академика М. Осими\nФормат: оч
- но-заочно\nТемы/контакты: темы: компьюте
- рные приложения для управления и устой
- чивого развития\, ИТ\, материаловедение\
- , оптика\, математика\, физика\; издание в
- ключено в РИНЦ/eLibrary/DOI (Scopus)\; орг. взнос 22
- 000 руб. (оформление статьи 2500 руб. отдель
- но)\; e-mail: cmsd2021@mail.ru\; очно-заочная\; приём 
- заявок до 18.12.2026\nСсылка: https://konferencii.ru/info/
- 154115
-URL:https://konferencii.ru/info/154115
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Через 3 дня дедлайн: VI Международн
- ая научно-практическая конференция «Ко
- мпьютерные приложения для управления и
-  устойчиво
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6053817593@konferencii
-DTSTAMP:20261219T050049Z
+UID:8794595887@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:📖 ! ДЕДЛАЙН подачи: НОВАЯ НАУКА: ИСТ
@@ -72,8 +38,8 @@ DESCRIPTION:Через 3 дня дедлайн: НОВАЯ НАУКА: И
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1744227407@konferencii
-DTSTAMP:20261219T050049Z
+UID:5493143993@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:📄 ! ДЕДЛАЙН подачи: Национальная (в
@@ -107,8 +73,8 @@ DESCRIPTION:Через 3 дня дедлайн: Национальная
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3474684064@konferencii
-DTSTAMP:20261219T050049Z
+UID:5377030155@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:📄 ! ДЕДЛАЙН подачи: Международная н
@@ -139,8 +105,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международна
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3162373469@konferencii
-DTSTAMP:20261219T050049Z
+UID:6817760463@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:📖 ! ДЕДЛАЙН подачи: СИНТЕЗ НАУКИ И О
@@ -169,8 +135,8 @@ DESCRIPTION:Через 3 дня дедлайн: СИНТЕЗ НАУКИ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8824757628@konferencii
-DTSTAMP:20261219T050049Z
+UID:3350017000@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:📖 ! ДЕДЛАЙН подачи: Международная н
@@ -203,8 +169,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международна
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7972756673@konferencii
-DTSTAMP:20261219T050049Z
+UID:9530839434@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:📖 ! ДЕДЛАЙН подачи: VI Международная
@@ -227,8 +193,8 @@ DESCRIPTION:Через 3 дня дедлайн: VI Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8798438592@konferencii
-DTSTAMP:20261219T050049Z
+UID:4252870982@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:📖 ! ДЕДЛАЙН подачи: ПРОБЛЕМЫ И ТЕНД
@@ -259,8 +225,8 @@ DESCRIPTION:Через 3 дня дедлайн: ПРОБЛЕМЫ И ТЕ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6705777363@konferencii
-DTSTAMP:20261219T050049Z
+UID:2969629362@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:📖 ! ДЕДЛАЙН подачи: Международный н
@@ -290,8 +256,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международны
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5362318719@konferencii
-DTSTAMP:20261219T050049Z
+UID:4022264318@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:📖 ! ДЕДЛАЙН подачи: 9-я Международна
@@ -321,8 +287,8 @@ DESCRIPTION:Через 3 дня дедлайн: 9-я Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5136564120@konferencii
-DTSTAMP:20261219T050049Z
+UID:736660825@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:📖 конференция: Международная науч
@@ -348,8 +314,8 @@ DESCRIPTION:Проведение: 10.01.2027\nДедлайн подачи
 URL:https://aeterna-ufa.ru/events/nk-839
 END:VEVENT
 BEGIN:VEVENT
-UID:3979341584@konferencii
-DTSTAMP:20261219T050049Z
+UID:9693570942@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📖 ! ДЕДЛАЙН подачи: X Всероссийская 
@@ -378,8 +344,8 @@ DESCRIPTION:Через 3 дня дедлайн: X Всероссийск
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3381578817@konferencii
-DTSTAMP:20261219T050049Z
+UID:6456401690@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📖 ! ДЕДЛАЙН подачи: V Международная 
@@ -413,8 +379,8 @@ DESCRIPTION:Через 3 дня дедлайн: V Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9593238048@konferencii
-DTSTAMP:20261219T050049Z
+UID:2641250967@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XV Международная
@@ -446,8 +412,8 @@ DESCRIPTION:Через 3 дня дедлайн: XV Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4041968883@konferencii
-DTSTAMP:20261219T050049Z
+UID:4456735498@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:📖 ! ДЕДЛАЙН подачи: VIII Международна
@@ -480,8 +446,8 @@ DESCRIPTION:Через 3 дня дедлайн: VIII Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8766930243@konferencii
-DTSTAMP:20261219T050049Z
+UID:6004966137@konferencii
+DTSTAMP:20261220T050139Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:📄 ! ДЕДЛАЙН подачи: Конкурсный отбо
