@@ -6,38 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Конференции ВАК/РИНЦ
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-UID:3462450141@konferencii
-DTSTAMP:20261226T050521Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:📖 ! ДЕДЛАЙН подачи: СИНТЕЗ НАУКИ И О
- БРАЗОВАНИЯ КАК МЕХАНИЗМ ПЕРЕХОДА К ПОС
- ТИНДУСТРИАЛЬНОМУ ОБЩЕСТВУ (НИЦ «Аэтерн
- а»\, заочная\, г. Ижевск) [РИНЦ\, платно]
-DESCRIPTION:Проведение: 25.12.2026\nДедлайн подачи
- : 25.12.2026\nИндексация: РИНЦ\nПубликация: пл
- атно\nМесто: г. Ижевск\, НИЦ «Аэтерна»\nФо
- рмат: заочно\nТемы/контакты: секции 05 (те
- хнические науки) + 06 (сельскохозяйствен
- ные науки)\; заочная конференция\; матер
- иалы в РИНЦ (eLibrary\, договор №242-02/2014К)\, сб
- орнику присваиваются ISBN/УДК/ББК\; оргвз
- нос 120 руб. за страницу\; e-mail info@aeterna-ufa.ru\, 
- тел. +7 (347) 266-60-68\; срок подачи — до даты к
- онференции\nСсылка: https://aeterna-ufa.ru/events/nk-837
-URL:https://aeterna-ufa.ru/events/nk-837
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Через 3 дня дедлайн: СИНТЕЗ НАУКИ 
- И ОБРАЗОВАНИЯ КАК МЕХАНИЗМ ПЕРЕХОДА К П
- ОСТИНДУСТРИАЛЬНОМУ ОБЩЕСТВУ (НИЦ «Аэте
- рна»\, заоч
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:3884279968@konferencii
-DTSTAMP:20261226T050521Z
+UID:6520679139@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:📖 ! ДЕДЛАЙН подачи: Международная н
@@ -70,8 +40,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международна
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2504053611@konferencii
-DTSTAMP:20261226T050521Z
+UID:228779290@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:📖 ! ДЕДЛАЙН подачи: VI Международная
@@ -94,8 +64,8 @@ DESCRIPTION:Через 3 дня дедлайн: VI Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9185280590@konferencii
-DTSTAMP:20261226T050521Z
+UID:5673132452@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:📖 ! ДЕДЛАЙН подачи: ПРОБЛЕМЫ И ТЕНД
@@ -126,8 +96,8 @@ DESCRIPTION:Через 3 дня дедлайн: ПРОБЛЕМЫ И ТЕ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9953185832@konferencii
-DTSTAMP:20261226T050521Z
+UID:9539221373@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:📖 ! ДЕДЛАЙН подачи: Международный н
@@ -157,8 +127,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международны
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3290120194@konferencii
-DTSTAMP:20261226T050521Z
+UID:1158716977@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:📖 ! ДЕДЛАЙН подачи: 9-я Международна
@@ -188,8 +158,8 @@ DESCRIPTION:Через 3 дня дедлайн: 9-я Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4923952114@konferencii
-DTSTAMP:20261226T050521Z
+UID:8529289758@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:📖 конференция: Международная науч
@@ -215,8 +185,8 @@ DESCRIPTION:Проведение: 10.01.2027\nДедлайн подачи
 URL:https://aeterna-ufa.ru/events/nk-839
 END:VEVENT
 BEGIN:VEVENT
-UID:3651880682@konferencii
-DTSTAMP:20261226T050521Z
+UID:1990927817@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📖 ! ДЕДЛАЙН подачи: X Всероссийская 
@@ -245,8 +215,8 @@ DESCRIPTION:Через 3 дня дедлайн: X Всероссийск
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3391482449@konferencii
-DTSTAMP:20261226T050521Z
+UID:3793279103@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📖 ! ДЕДЛАЙН подачи: V Международная 
@@ -280,8 +250,8 @@ DESCRIPTION:Через 3 дня дедлайн: V Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9798144433@konferencii
-DTSTAMP:20261226T050521Z
+UID:3198837086@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XV Международная
@@ -313,8 +283,8 @@ DESCRIPTION:Через 3 дня дедлайн: XV Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6744774915@konferencii
-DTSTAMP:20261226T050521Z
+UID:2181673412@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:📖 ! ДЕДЛАЙН подачи: VIII Международна
@@ -347,8 +317,70 @@ DESCRIPTION:Через 3 дня дедлайн: VIII Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7724243421@konferencii
-DTSTAMP:20261226T050521Z
+UID:7364307535@konferencii
+DTSTAMP:20261227T050207Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:📖 ! ДЕДЛАЙН подачи: X Глобальная кон
+ ференция по индустриализации ближнего 
+ космоса (GCNSI 2027) [РИНЦ\, не указано]
+DESCRIPTION:Проведение: 10.09.2027–11.09.2027\nДедлайн
+  подачи: 01.03.2027\nИндексация: РИНЦ\nПублик
+ ация: не указано\nМесто: Беларусь\, Минск
+ \nФормат: не указано\nТемы/контакты: Смеж
+ ная экологическая тематика: в каталоге 
+ указаны экология и природопользование\
+ , науки о Земле\, биотехнологии. Организ
+ атор: ООО «Астроинженерные технологии»
+ \, член IAF. Даты\, дедлайн и РИНЦ указаны н
+ а последней странице списка. Информаци
+ онное письмо не открывалось из-за лимит
+ а страниц\; стоимость и формат не указан
+ ы.\nСсылка: https://konferencii.ru/info/154672
+URL:https://konferencii.ru/info/154672
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня дедлайн: X Глобальная к
+ онференция по индустриализации ближне
+ го космоса (GCNSI 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9292887924@konferencii
+DTSTAMP:20261227T050207Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:📖 ! ДЕДЛАЙН подачи: Международная н
+ аучно-техническая конференция студент
+ ов\, аспирантов и молодых учёных «Научн
+ ая сессия ТУСУР – 2027» [РИНЦ\, не указано]
+DESCRIPTION:Проведение: 19.05.2027–21.05.2027\nДедлайн
+  подачи: 10.03.2027\nИндексация: РИНЦ\nПублик
+ ация: не указано\nМесто: Россия\, Томск\, 
+ Томский государственный университет с
+ истем управления и радиоэлектроники\nФ
+ ормат: не указано\nТемы/контакты: ИТ\, ра
+ диоэлектроника\, технические науки\, эл
+ ектротехника. Даты проведения\, срок за
+ явок и РИНЦ указаны на последней страни
+ це каталога. Стоимость и формат в списк
+ е не указаны\; информационное письмо не 
+ открывалось из-за лимита страниц.\nСсыл
+ ка: https://konferencii.ru/info/154711
+URL:https://konferencii.ru/info/154711
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня дедлайн: Международна
+ я научно-техническая конференция студе
+ нтов\, аспирантов и молодых учёных «Нау
+ чная сессия 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6028164334@konferencii
+DTSTAMP:20261227T050207Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:📄 ! ДЕДЛАЙН подачи: Конкурсный отбо
@@ -381,6 +413,40 @@ DESCRIPTION:Через 3 дня дедлайн: Конкурсный от
  бор статей для выпуска издания «Эффект
  ивное управление: научный альманах пам
  яти професс
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4642530413@konferencii
+DTSTAMP:20261227T050207Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:🏅 ! ДЕДЛАЙН подачи: 37-я Международн
+ ая научно-техническая конференция «СВЧ
+ -техника и телекоммуникационные технол
+ огии» (КрыМиКо’2027) [ВАК+РИНЦ\, не указан
+ о]
+DESCRIPTION:Проведение: 05.09.2027–11.09.2027\nДедлайн
+  подачи: 20.05.2027\nИндексация: ВАК+РИНЦ\nПуб
+ ликация: не указано\nМесто: Россия\, Сева
+ стополь\nФормат: не указано\nТемы/контак
+ ты: Телекоммуникации\, радиоэлектроник
+ а\, СВЧ-техника. Организаторы: Севастопо
+ льский государственный университет\, И
+ РЭ РАН и другие. На странице списка указ
+ аны eLibrary.ru\, Перечень ВАК и РИНЦ\; услови
+ я конкретной публикации требуют провер
+ ки по информационному письму. Даты и де
+ длайн взяты из списка\; стоимость и форм
+ ат не указаны.\nСсылка: https://konferencii.ru/info/154
+ 654
+URL:https://konferencii.ru/info/154654
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня дедлайн: 37-я Междунаро
+ дная научно-техническая конференция «С
+ ВЧ-техника и телекоммуникационные техн
+ ологии» (К
 END:VALARM
 END:VEVENT
 END:VCALENDAR
