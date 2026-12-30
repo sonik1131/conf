@@ -6,64 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Конференции ВАК/РИНЦ
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-UID:1840569885@konferencii
-DTSTAMP:20261229T050225Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:📖 ! ДЕДЛАЙН подачи: VI Международная
-  научно-практическая конференция аспир
- антов и молодых учёных «Современные на
- учные тенденции в ветеринари [РИНЦ\, не 
- указано]
-DESCRIPTION:Проведение: 28.12.2026\nДедлайн подачи
- : 28.12.2026\nИндексация: РИНЦ\nПубликация: не
-  указано\nСсылка: https://konferencii.ru/info/153751\nСа
- йт конференции: http://mnic.pgau.ru
-URL:http://mnic.pgau.ru
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Через 3 дня дедлайн: VI Международн
- ая научно-практическая конференция асп
- ирантов и молодых учёных «Современные 
- научные те
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2455682553@konferencii
-DTSTAMP:20261229T050225Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:📖 ! ДЕДЛАЙН подачи: ПРОБЛЕМЫ И ТЕНД
- ЕНЦИИ НАУЧНЫХ ПРЕОБРАЗОВАНИЙ В УСЛОВИЯ
- Х ТРАНСФОРМАЦИИ ОБЩЕСТВА (НИЦ «Аэтерна
- »\, заочная\, г. Екатеринбург) [РИНЦ\, плат
- но]
-DESCRIPTION:Проведение: 28.12.2026\nДедлайн подачи
- : 28.12.2026\nИндексация: РИНЦ\nПубликация: пл
- атно\nМесто: г. Екатеринбург\, НИЦ «Аэтер
- на»\nФормат: заочно\nТемы/контакты: секц
- ии 05 (технические науки) + 06 (сельскохозя
- йственные науки)\; заочная конференция\;
-  материалы в РИНЦ (eLibrary\, договор №242-02/201
- 4К)\, сборнику присваиваются ISBN/УДК/ББК\; 
- оргвзнос 120 руб. за страницу\; e-mail science@aete
- rna-ufa.ru\, тел. +7 (347) 266-60-68\; шифр NK-838-RF\; срок 
- подачи — до даты конференции\nСсылка: htt
- ps://aeterna-ufa.ru/events/nk-838-rf
-URL:https://aeterna-ufa.ru/events/nk-838-rf
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Через 3 дня дедлайн: ПРОБЛЕМЫ И ТЕ
- НДЕНЦИИ НАУЧНЫХ ПРЕОБРАЗОВАНИЙ В УСЛОВ
- ИЯХ ТРАНСФОРМАЦИИ ОБЩЕСТВА (НИЦ «Аэтер
- на»\, заочна
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:4805859723@konferencii
-DTSTAMP:20261229T050225Z
+UID:4324045893@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XXXVII Международн
@@ -96,8 +40,8 @@ DESCRIPTION:Через 3 дня дедлайн: XXXVII Междунаро
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8056391610@konferencii
-DTSTAMP:20261229T050225Z
+UID:2347082803@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:📖 ! ДЕДЛАЙН подачи: Международный н
@@ -127,8 +71,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международны
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1040884428@konferencii
-DTSTAMP:20261229T050225Z
+UID:3678823266@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:📖 ! ДЕДЛАЙН подачи: 9-я Международна
@@ -158,8 +102,8 @@ DESCRIPTION:Через 3 дня дедлайн: 9-я Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4920777412@konferencii
-DTSTAMP:20261229T050225Z
+UID:8827536122@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:📖 конференция: Международная науч
@@ -170,23 +114,22 @@ SUMMARY:📖 конференция: Международная науч
 DESCRIPTION:Проведение: 10.01.2027\nДедлайн подачи
  : не указан\nИндексация: РИНЦ\nПубликаци
  я: платно\nМесто: Оренбург\, РФ\nФормат: н
- е указано\nТемы/контакты: Шифр NK-839. Тема
- тика: интеллектуальные технологии\, циф
- ровое будущее. По общим условиям на стр
- анице организатора сборники размещают
- ся в eLibrary по договору № 242-02/2014К\; оргвзн
- ос 120 руб. за страницу\, печатный сборник
-  300 руб. с доставкой. Дата проведения и п
- олная ссылка взяты из графика\; срок под
- ачи и формат в графике не указаны\, инфо
- рмационное письмо не проверено в преде
- лах бюджета открытий. \nСсылка: https://aeterna-
- ufa.ru/events/nk-839
+ е указано\nТемы/контакты: Проверено 30.12.2
+ 026 по графику организатора: NK-839\, провед
+ ение 10.01.2027 в Оренбурге. Интеллектуальн
+ ые технологии и цифровое будущее\; сбор
+ ники размещаются в eLibrary по договору № 24
+ 2-02/2014К. Актуальные общие финансовые усл
+ овия: 140 руб./страница\, печатный сборник
+  400 руб. с почтовой доставкой (ранее в ба
+ зе 120 и 300 руб.). Дедлайн и формат в график
+ е не указаны\; информационное письмо не 
+ прове\nСсылка: https://aeterna-ufa.ru/events/nk-839
 URL:https://aeterna-ufa.ru/events/nk-839
 END:VEVENT
 BEGIN:VEVENT
-UID:2563948483@konferencii
-DTSTAMP:20261229T050225Z
+UID:7003465396@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📖 ! ДЕДЛАЙН подачи: X Всероссийская 
@@ -215,8 +158,8 @@ DESCRIPTION:Через 3 дня дедлайн: X Всероссийск
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3382213851@konferencii
-DTSTAMP:20261229T050225Z
+UID:9784905936@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📖 ! ДЕДЛАЙН подачи: V Международная 
@@ -250,8 +193,8 @@ DESCRIPTION:Через 3 дня дедлайн: V Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:958510339@konferencii
-DTSTAMP:20261229T050225Z
+UID:7790871277@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XV Международная
@@ -283,8 +226,8 @@ DESCRIPTION:Через 3 дня дедлайн: XV Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2704579301@konferencii
-DTSTAMP:20261229T050225Z
+UID:5578235119@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:📖 ! ДЕДЛАЙН подачи: VIII Международна
@@ -317,8 +260,8 @@ DESCRIPTION:Через 3 дня дедлайн: VIII Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3549738518@konferencii
-DTSTAMP:20261229T050225Z
+UID:8114458296@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:📖 ! ДЕДЛАЙН подачи: X Глобальная кон
@@ -347,8 +290,8 @@ DESCRIPTION:Через 3 дня дедлайн: X Глобальная к
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9795662682@konferencii
-DTSTAMP:20261229T050225Z
+UID:3454590870@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XXIX Международна
@@ -381,8 +324,8 @@ DESCRIPTION:Через 3 дня дедлайн: XXIX Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8455346649@konferencii
-DTSTAMP:20261229T050225Z
+UID:7430456053@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:📖 ! ДЕДЛАЙН подачи: Международная н
@@ -416,8 +359,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международна
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9930849109@konferencii
-DTSTAMP:20261229T050225Z
+UID:5058886455@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:📄 ! ДЕДЛАЙН подачи: Конкурсный отбо
@@ -453,8 +396,8 @@ DESCRIPTION:Через 3 дня дедлайн: Конкурсный от
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3441999942@konferencii
-DTSTAMP:20261229T050225Z
+UID:9219081063@konferencii
+DTSTAMP:20261230T050145Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🏅 ! ДЕДЛАЙН подачи: 37-я Международн
