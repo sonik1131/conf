@@ -6,39 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Конференции ВАК/РИНЦ
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-UID:2927495565@konferencii
-DTSTAMP:20270101T050204Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:📖 ! ДЕДЛАЙН подачи: 9-я Международна
- я молодёжная конференция «Радиоэлектр
- оника\, электротехника и энергетика» (Н
- ИУ МЭИ\, Москва) [РИНЦ\, не указано]
-DESCRIPTION:Проведение: 07.04.2027–09.04.2027\nДедлайн
-  подачи: 31.12.2026\nИндексация: РИНЦ\nПублик
- ация: не указано\nМесто: Москва\, НИУ «МЭ
- И» (при участии IEEE IAS\, AASTMT и др.)\nФормат: 
- очно\nТемы/контакты: ИТ/электроника/эне
- ргетика: радиоэлектроника\, электротех
- ника\, энергетика\, информационные техн
- ологии\; издание включено в РИНЦ\, Scopus\, eL
- ibrary\; сайт reepe.mpei.ru/IEEE\; контакты: кафедра 
- ЭЭС НИУ МЭИ\, ул. Красноказарменная\, 17\, 
- тел. 8 (495) 362-79-48\, e-mail reepe.conf@gmail.com\nСсылка: h
- ttps://konferencii.ru/info/153663
-URL:https://konferencii.ru/info/153663
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Через 3 дня дедлайн: 9-я Международ
- ная молодёжная конференция «Радиоэлек
- троника\, электротехника и энергетика» 
- (НИУ МЭИ\, М
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5912313567@konferencii
-DTSTAMP:20270101T050204Z
+UID:3142265469@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:📄 ! ДЕДЛАЙН подачи: Международная н
@@ -60,8 +29,8 @@ DESCRIPTION:Проведение: 07.01.2027\nДедлайн подачи
  .ru\, но включение именно в РИНЦ/ВАК не по
  дтверждено\; type «другое» до проверки. Ст
  оимость и формат\nСсылка: https://konferencii.ru/inf
- o/154714
-URL:https://konferencii.ru/info/154714
+ o/154714\nСайт конференции: https://os-russia.com
+URL:https://os-russia.com
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
@@ -72,8 +41,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международна
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2005617496@konferencii
-DTSTAMP:20270101T050204Z
+UID:3213625529@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:📖 конференция: Международная науч
@@ -98,8 +67,8 @@ DESCRIPTION:Проведение: 10.01.2027\nДедлайн подачи
 URL:https://aeterna-ufa.ru/events/nk-839
 END:VEVENT
 BEGIN:VEVENT
-UID:1812956465@konferencii
-DTSTAMP:20270101T050204Z
+UID:8843231833@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📖 ! ДЕДЛАЙН подачи: X Всероссийская 
@@ -128,8 +97,8 @@ DESCRIPTION:Через 3 дня дедлайн: X Всероссийск
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:171405903@konferencii
-DTSTAMP:20270101T050204Z
+UID:7519688975@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📖 ! ДЕДЛАЙН подачи: V Международная 
@@ -163,8 +132,8 @@ DESCRIPTION:Через 3 дня дедлайн: V Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6510830373@konferencii
-DTSTAMP:20270101T050204Z
+UID:2197781177@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XV Международная
@@ -196,8 +165,8 @@ DESCRIPTION:Через 3 дня дедлайн: XV Международн
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4433595251@konferencii
-DTSTAMP:20270101T050204Z
+UID:8837711988@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:📖 ! ДЕДЛАЙН подачи: VIII Международна
@@ -230,8 +199,8 @@ DESCRIPTION:Через 3 дня дедлайн: VIII Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9384978026@konferencii
-DTSTAMP:20270101T050204Z
+UID:3268852873@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:📖 ! ДЕДЛАЙН подачи: X Глобальная кон
@@ -260,8 +229,8 @@ DESCRIPTION:Через 3 дня дедлайн: X Глобальная к
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9589370334@konferencii
-DTSTAMP:20270101T050204Z
+UID:4263529110@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XXIX Международна
@@ -294,8 +263,8 @@ DESCRIPTION:Через 3 дня дедлайн: XXIX Международ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4576017487@konferencii
-DTSTAMP:20270101T050204Z
+UID:9559395073@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:📖 ! ДЕДЛАЙН подачи: Международная н
@@ -329,8 +298,8 @@ DESCRIPTION:Через 3 дня дедлайн: Международна
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9911735166@konferencii
-DTSTAMP:20270101T050204Z
+UID:4773728529@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:📖 ! ДЕДЛАЙН подачи: XXVII Международн
@@ -361,8 +330,8 @@ DESCRIPTION:Через 3 дня дедлайн: XXVII Междунаро
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7460040563@konferencii
-DTSTAMP:20270101T050204Z
+UID:4087558454@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:📄 ! ДЕДЛАЙН подачи: Конкурсный отбо
@@ -398,8 +367,8 @@ DESCRIPTION:Через 3 дня дедлайн: Конкурсный от
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1874798536@konferencii
-DTSTAMP:20270101T050204Z
+UID:6454040472@konferencii
+DTSTAMP:20270102T050208Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🏅 ! ДЕДЛАЙН подачи: 37-я Международн
@@ -429,6 +398,41 @@ DESCRIPTION:Через 3 дня дедлайн: 37-я Междунаро
  дная научно-техническая конференция «С
  ВЧ-техника и телекоммуникационные техн
  ологии» (К
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:13211843@konferencii
+DTSTAMP:20270102T050208Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:📄 ! ДЕДЛАЙН подачи: XIX Международна
+ я научно-практическая конференция «Инф
+ ормация и образование: границы коммуни
+ каций» [конференция\, не указано]
+DESCRIPTION:Проведение: 05.07.2027–08.07.2027\nДедлайн
+  подачи: 30.05.2027\nИндексация: конференция\
+ nПубликация: не указано\nМесто: Россия\, 
+ Горно-Алтайск\nФормат: не указано\nТемы/
+ контакты: Проверено 02.01.2027 по последней 
+ странице каталога (11): явно указаны инфо
+ рмационные технологии\, образование и п
+ едагогика. Организаторы: Горно-Алтайск
+ ий государственный университет\, НИ ТГУ
+ \, СПбГЭТУ «ЛЭТИ» и другие. Проведение 05
+ –08.07.2027\, срок заявок 30.05.2027. Указано eLibrar
+ y.ru\; включение именно в РИНЦ/ВАК не подт
+ верждено\, поэтому type «другое». Стоимос
+ ть и формат не указаны\; информационное\
+ nСсылка: https://konferencii.ru/info/154718\nИнформацио
+ нное письмо: https://konferencii.ru/download/154718
+URL:https://konferencii.ru/download/154718
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня дедлайн: XIX Международ
+ ная научно-практическая конференция «И
+ нформация и образование: границы комму
+ никаций»
 END:VALARM
 END:VEVENT
 END:VCALENDAR
